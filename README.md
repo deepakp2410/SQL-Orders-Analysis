@@ -52,7 +52,7 @@ FROM Orders;
 
 ## 📷 Screenshots
 
-You can view visual representations of this SQL project and the query results in action on my **[LinkedIn profile](www.linkedin.com/in/deepak-patil-23772b252)**.
+You can view visual representations of this SQL project and the query results in action on my **[LinkedIn profile](https://www.linkedin.com/in/deepakpatil-23772b252/)**.
 
 ## 📂 Project Structure
 
@@ -71,7 +71,7 @@ SQL_Orders_Analysis/
 ## 👨‍💻 Author
 
 Made with ❤️ by **Deepak**  
-🔗 [GitHub](https://github.com/deepakp2410) • [LinkedIn](www.linkedin.com/in/deepak-patil-23772b252) • [Portfolio](https://deepakpatilportfolio.super.site)
+🔗 [GitHub](https://github.com/deepakp2410) • [LinkedIn](https://www.linkedin.com/in/deepakpatil-23772b252/) • [Portfolio](https://deepakpatilportfolio.super.site)
 
 ## 📜 License
 
